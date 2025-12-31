@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rekomendasi Produk Shopee Terbaik</title>
+<meta name="description" content="Rekomendasi produk Shopee terbaik, terpercaya, dan harga promo hari ini.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #ff6a00;
+    --secondary: #ff8c42;
+    --bg-dark: #020617;
+    --card: rgba(255,255,255,0.9);
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at top, #1e293b, var(--bg-dark));
+    color: #e5e7eb;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+/* SEARCH */
+.search-wrap {
+    text-align: center;
+    margin: 25px 0 10px;
+}
+
+.search-wrap input {
+    width: 90%;
+    max-width: 420px;
+    padding: 12px 18px;
+    border-radius: 25px;
+    border: 2px solid var(--primary);
+    font-size: 1rem;
+    outline: none;
+}
+
+/* FILTER */
+.filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0 30px;
+}
+
+.filter button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: #1e293b;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.filter button.active,
+.filter button:hover {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 15px 40px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: var(--card);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+    transition: 0.35s;
+    color: #020617;
+}
+
+.card.hide {
+    display: none;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 16px;
+}
+
+.card-body h3 {
+    margin: 0 0 6px;
+    font-size: 1.05rem;
+}
+
+.card-body p {
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+/* BUTTON */
+.btn {
+    display: block;
+    margin-top: 12px;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    color: white;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(2,6,23,0.8);
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🔥 Produk Shopee Pilihan Terbaik</h1>
+    <p>Teruji • Viral • Harga Paling Worth It</p>
+</header>
+
+<!-- SEARCH -->
+<div class="search-wrap">
+    <input type="text" id="searchBox" placeholder="Cari produk...">
+</div>
+
+<!-- FILTER -->
+<div class="filter">
+    <button class="active" data-filter="all">Semua</button>
+    <button data-filter="rumah">Peralatan Rumah</button>
+    <button data-filter="outfit">Outfit</button>
+    <button data-filter="aksesoris">Aksesoris</button>
+</div>
+
+<div class="container">
+<div class="grid">
+
+    <!-- RUMAH -->
+    <div class="card" data-category="rumah">
+        <img src="images/mejadapur.jpeg">
+        <div class="card-body">
+            <h3>Meja Dapur Minimalis</h3>
+            <p>Meja Dapur Minimalis 3 Susun Kayu Kompor 2 Tungku dengan harga Rp59.865. Dapatkan di Shopee sekarang!</p>
+            <a class="btn" data-link="https://s.shopee.co.id/9KbQlXCbig?share_channel_code=1">BELI SEKARANG</a>
+        </div>
+    </div>
+
+    <div class="card" data-category="rumah">
+        <img src="images/Kaca.jpeg">
+        <div class="card-body">
+            <h3>Cermin Dinding Curve</h3>
+            <p>Standing Mirror Kaca Tebal 3mm sudut curve sudah ada penyangga dan bisa tempel dinding multifungsi - cermin aesthetic - cermin rias - kaca berdiri fullbody dengan harga Rp63.000. Dapatkan di Shopee sekarang!</p>
+            <a class="btn" data-link="https://s.shopee.co.id/40ZuQ4RB4q?share_channel_code=1">BELI SEKARANG</a>
+        </div>
+    </div>
+
+    <!-- OUTFIT -->
+    <div class="card" data-category="outfit">
+        <img src="images/jaketgunungcred.jpeg">
+        <div class="card-body">
+            <h3>Jaket Gunung Gorpcore CREDIFOX</h3>
+            <p>Nyaman, stylish, CREDIFOX Jaket Gorpcore Climber Series - Jaket Gunung Gorpcore - Gorpcore Jacket dengan harga Rp199.980. Dapatkan di Shopee sekarang! . Untuk detail produk, klik dibawah ini</p>
+            <a class="btn" data-link="https://s.shopee.co.id/gJSSGAGrz?share_channel_code=1">BELI SEKARANG</a>
+        </div>
+    </div>
+
+     <div class="card" data-category="outfit">
+        <img src="images/bogaboo.jpeg">
+        <div class="card-body">
+            <h3>Jaket Gunung Gorpcore BOGABOO</h3>
+            <p>BOGABOO JACKET GAMMA WATERPROOF Pria Wanita  - JAKET GUNUNG Gorpcore - Jaket Anti Air Inner Polar windproof - Jaket Hoodie Gunung Outdoor Hiking Sport dengan harga Rp289.999. Dapatkan di Shopee sekarang!. Untuk detail produk, klik dibawah ini</p>
+            <a class="btn" data-link="https://s.shopee.co.id/4q91QPE7U2?share_channel_code=1">BELI SEKARANG</a>
+        </div>
+    </div>
+
+    <div class="card" data-category="outfit">
+        <img src="images/carumbay.jpeg">
+        <div class="card-body">
+            <h3>Jaket Gunung Gorpcore CARUMBY</h3>
+            <p>Cek Jaket Gunung  Carumby Drizzle Pria Wanita Unisex dengan harga Rp359.000. Dapatkan di Shopee sekarang!</p>
+            <a class="btn" data-link="https://s.shopee.co.id/Lgc63zHBD?share_channel_code=1">BELI SEKARANG</a>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<footer>
+© 2025 • Affiliate Partner Shopee
+</footer>
+
+<script>
+// ========== AFFILIATE ==========
+const AFFILIATE_ID = "ahmad123"; // GANTI ID KAMU
+
+document.querySelectorAll(".btn").forEach(btn => {
+    btn.href = btn.dataset.link + "?utm_campaign=" + AFFILIATE_ID;
+    btn.target = "_blank";
+});
+
+// ========== FILTER & SEARCH ==========
+const buttons = document.querySelectorAll(".filter button");
+const cards = document.querySelectorAll(".card");
+const searchBox = document.getElementById("searchBox");
+
+let activeCategory = "all";
+let searchText = "";
+
+// Filter kategori
+buttons.forEach(btn => {
+    btn.onclick = () => {
+        buttons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.filter;
+        applyFilter();
+    };
+});
+
+// Search
+searchBox.addEventListener("input", () => {
+    searchText = searchBox.value.toLowerCase();
+    applyFilter();
+});
+
+// Gabungan filter + search
+function applyFilter() {
+    cards.forEach(card => {
+        const title = card.querySelector("h3").innerText.toLowerCase();
+        const desc = card.querySelector("p").innerText.toLowerCase();
+        const category = card.dataset.category;
+
+        const matchCategory = (activeCategory === "all" || category === activeCategory);
+        const matchSearch = (title.includes(searchText) || desc.includes(searchText));
+
+        card.style.display = (matchCategory && matchSearch) ? "block" : "none";
+    });
+}
+</script>
+
+</body>
+</html>
